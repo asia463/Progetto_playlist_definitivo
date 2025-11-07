@@ -5,8 +5,22 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:progetto"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Playlist" Height="450" Width="800">
     <Grid>
-
+        <Grid.RowDefinitions>
+            <RowDefinition Height="12*"/>
+            <RowDefinition Height="205*"/>
+        </Grid.RowDefinitions>
+        <TextBox HorizontalAlignment="Left" Height="24" Margin="408,86,0,0" TextWrapping="Wrap" Text="Nome brano: " VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <TextBlock HorizontalAlignment="Center" Height="44" Margin="0,10,0,0" TextWrapping="Wrap" Text="PLAYLIST MUSICALE" VerticalAlignment="Top" Width="348" FontFamily="Stencil" FontSize="36" Foreground="#FF187580" Grid.RowSpan="2"/>
+        <TextBox HorizontalAlignment="Left" Height="24" Margin="408,115,0,0" TextWrapping="Wrap" Text="Artista:" VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <TextBox HorizontalAlignment="Left" Height="22" Margin="165,85,0,0" TextWrapping="Wrap" Text="Nome del CD: " VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <Button Content="Aggiungi CD" HorizontalAlignment="Left" Height="23" Margin="165,117,0,0" VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <Button Content="Rimuovi Brano dal CD" HorizontalAlignment="Left" Height="23" Margin="408,206,0,0" VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <Button Content="Aggiungi Brano al CD" HorizontalAlignment="Left" Height="23" Margin="408,178,0,0" VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <Label Content="Creazione di un CD" HorizontalAlignment="Left" Height="47" Margin="165,39,0,0" Grid.Row="1" VerticalAlignment="Top" Width="186" FontSize="20" Background="{x:Null}" Foreground="#FF187580"/>
+        <TextBox HorizontalAlignment="Left" Height="24" Margin="408,144,0,0" TextWrapping="Wrap" Text="Nome brano: " VerticalAlignment="Top" Width="186" Grid.Row="1"/>
+        <Label Content="Gestione Brano" HorizontalAlignment="Left" Height="47" Margin="428,39,0,0" Grid.Row="1" VerticalAlignment="Top" Width="146" FontSize="20" Background="{x:Null}" Foreground="#FF187580"/>
+        <ListBox HorizontalAlignment="Left" Height="155" Margin="36,245,0,0" Grid.Row="1" VerticalAlignment="Top" Width="704" d:ItemsSource="{d:SampleData ItemCount=5}"/>
     </Grid>
 </Window>
